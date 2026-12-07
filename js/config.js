@@ -4,7 +4,7 @@
  * las reglas de Firestore con la huella de la palabra.
  */
 export const FIREBASE = {
-  apiKey: "AIzaSyD7•••••••••••••••••••••••••••••••",
+  apiKey: "AIzaSyD7-VB1y1InR_sX1YqRKAp0p9Cw1srLrnI",
   authDomain: "descanso-navideno.firebaseapp.com",
   projectId: "descanso-navideno",
   storageBucket: "descanso-navideno.firebasestorage.app",
