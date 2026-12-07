@@ -16,4 +16,12 @@
  *   appId: "1:123456789:web:abc123"
  * };
  */
-export const FIREBASE = null;
+// Your web app's Firebase configuration
+const firebaseConfig = {
+  apiKey: "AIzaSyD7-VB1y1InR_sX1YqRKAp0p9Cw1srLrnI",
+  authDomain: "descanso-navideno.firebaseapp.com",
+  projectId: "descanso-navideno",
+  storageBucket: "descanso-navideno.firebasestorage.app",
+  messagingSenderId: "987249545239",
+  appId: "1:987249545239:web:cae85eede906a14b2d8c52"
+};
