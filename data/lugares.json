@@ -1,0 +1,181 @@
+{
+  "titulo": "Nuestro descanso navideño",
+  "subtitulo": "Para quedarnos el 28 o 29 de diciembre",
+  "secciones": [
+    {
+      "id": "airbnb",
+      "icono": "🏡",
+      "nombre": "Airbnb"
+    },
+    {
+      "id": "montana",
+      "icono": "⛰️",
+      "nombre": "Montaña"
+    },
+    {
+      "id": "playa",
+      "icono": "🏖️",
+      "nombre": "Playa"
+    },
+    {
+      "id": "boqueron",
+      "icono": "🌋",
+      "nombre": "Boquerón"
+    },
+    {
+      "id": "hotel",
+      "icono": "🏨",
+      "nombre": "Hotel SS"
+    }
+  ],
+  "etiquetas": [
+    "Ciudad",
+    "Montaña",
+    "Playa",
+    "Boquerón",
+    "Otro"
+  ],
+  "lugares": [
+    {
+      "id": "s0",
+      "seccion": "hotel",
+      "etiqueta": "",
+      "nombre": "Las Magnolias | Hotel Boutique",
+      "link": "",
+      "precio": "",
+      "fechas": "28 o 29",
+      "notas": "Piscina, desayuno a la carta incluido, Zona Rosa. Google 4.5★",
+      "fotos": []
+    },
+    {
+      "id": "s1",
+      "seccion": "hotel",
+      "etiqueta": "",
+      "nombre": "Kaleo Hotel Boutique",
+      "link": "http://www.hotelkaleo.com/",
+      "precio": "",
+      "fechas": "28 o 29",
+      "notas": "Solo ~12 habitaciones, desayuno a la carta incluido, muy íntimo. Sin piscina. Google 4.7★",
+      "fotos": []
+    },
+    {
+      "id": "s2",
+      "seccion": "hotel",
+      "etiqueta": "",
+      "nombre": "Hilton San Salvador",
+      "link": "https://www.hilton.com/en/hotels/salsahh-hilton-san-salvador/",
+      "precio": "",
+      "fechas": "28 o 29",
+      "notas": "Buffet de desayuno muy elogiado y vistas a la ciudad en pisos altos. Google 4.6★",
+      "fotos": []
+    },
+    {
+      "id": "s3",
+      "seccion": "hotel",
+      "etiqueta": "",
+      "nombre": "Barceló San Salvador",
+      "link": "https://www.barcelo.com/en-us/barcelo-san-salvador/",
+      "precio": "",
+      "fechas": "28 o 29",
+      "notas": "Piscina con jacuzzi, elegancia clásica. Pedir piso alto. Google 4.6★",
+      "fotos": []
+    },
+    {
+      "id": "s4",
+      "seccion": "hotel",
+      "etiqueta": "",
+      "nombre": "Sheraton Presidente",
+      "link": "https://www.marriott.com/en-us/hotels/salsi-sheraton-presidente-san-salvador-hotel/overview/",
+      "precio": "",
+      "fechas": "28 o 29",
+      "notas": "Piscina interior y buen desayuno buffet, junto a Zona Rosa. Google 4.5★",
+      "fotos": []
+    },
+    {
+      "id": "s5",
+      "seccion": "hotel",
+      "etiqueta": "",
+      "nombre": "Hotel Arkam",
+      "link": "https://arkamhotel.com/",
+      "precio": "",
+      "fechas": "28 o 29",
+      "notas": "Restaurante en la azotea, cerca del centro histórico. Google 4.9★",
+      "fotos": []
+    },
+    {
+      "id": "airbnb-unique",
+      "seccion": "airbnb",
+      "etiqueta": "Ciudad",
+      "nombre": "Avitat Unique · apartamento en Escalón",
+      "link": "https://www.airbnb.cl/rooms/1669878837583750366?check_in=2026-12-29&check_out=2026-12-30&guests=2&adults=2",
+      "precio": "$88 / noche",
+      "fechas": "28→29 o 29→30",
+      "notas": "★ 4.93 (41 reseñas) · Anfitrión: Ivette Emely (Superanfitrión)\n1 habitación con cama queen + sofá cama · 1 baño · hasta 3 huéspedes\nPiscina y gimnasio en el piso 15, rooftop con vista a la ciudad, seguridad 24/7 y parqueo asignado gratis\nColonia Escalón, cerca de Galerías y Redondel Masferrer\nOjo: no se permiten visitas y piden identificación de todos los huéspedes. Confirmar disponibilidad y precio final en Airbnb.",
+      "fotos": [
+        "img/lugares/airbnb-unique/1.jpg",
+        "img/lugares/airbnb-unique/2.jpg",
+        "img/lugares/airbnb-unique/3.jpg",
+        "img/lugares/airbnb-unique/4.jpg",
+        "img/lugares/airbnb-unique/5.jpg",
+        "img/lugares/airbnb-unique/6.jpg",
+        "img/lugares/airbnb-unique/7.jpg",
+        "img/lugares/airbnb-unique/8.jpg",
+        "img/lugares/airbnb-unique/9.jpg"
+      ]
+    },
+    {
+      "id": "cabana-viu",
+      "seccion": "airbnb",
+      "etiqueta": "Montaña",
+      "nombre": "Cabañas VIU Signature A-Frame",
+      "link": "https://www.airbnb.cl/rooms/1600273880284798497?check_in=2026-12-28&check_out=2026-12-29&guests=2&adults=2",
+      "precio": "$128 / noche",
+      "fechas": "28→29 o 29→30",
+      "notas": "★ 4.95 (22 reseñas) · Favorito entre huéspedes · Anfitrión: Mauricio\nCabaña en A rodeada de bosque cerca de San Salvador, con paredes de vidrio y vista\n1 habitación (cama doble + sofá cama) · 1 baño · hasta 4 huéspedes\nPiscina, parrilla, patio, TV, wifi y parqueo gratis\nOjo: el anuncio no lista detector de humo ni de monóxido. Confirmar disponibilidad y precio final en Airbnb.",
+      "fotos": [
+        "img/lugares/cabana-viu/1.jpg",
+        "img/lugares/cabana-viu/2.jpg",
+        "img/lugares/cabana-viu/3.jpg",
+        "img/lugares/cabana-viu/4.jpg",
+        "img/lugares/cabana-viu/5.jpg",
+        "img/lugares/cabana-viu/6.jpg",
+        "img/lugares/cabana-viu/7.jpg",
+        "img/lugares/cabana-viu/8.jpg",
+        "img/lugares/cabana-viu/9.jpg"
+      ]
+    },
+    {
+      "id": "apaneca-amavi",
+      "seccion": "airbnb",
+      "etiqueta": "Montaña",
+      "nombre": "Montaña Amavi · Apaneca",
+      "link": "https://www.airbnb.cl/rooms/1772011666271094639?check_in=2026-12-29&check_out=2026-12-30&guests=2&adults=2",
+      "precio": "$143 / noche",
+      "fechas": "Solo 29→30",
+      "notas": "★ 4.0 (7 reseñas) · Anfitrión: Zedrick\nCabaña para parejas en Apaneca (zona Laguna Verde, 1600 m), con paredes de vidrio, piscina privada y fogata\n1 cama queen · 1 baño · máximo 2 huéspedes\nOjo: calificación baja (Airbnb la ubica entre el 10 % peor valorado), hace falta vehículo 4x4 y hay muchas escaleras\nReglas estrictas con multas (fiestas, ruido, fumar). Check-in 3–11 p. m., check-out 11 a. m. Confirmar disponibilidad y precio final en Airbnb.",
+      "fotos": [
+        "img/lugares/apaneca-amavi/1.jpg",
+        "img/lugares/apaneca-amavi/2.jpg",
+        "img/lugares/apaneca-amavi/3.jpg",
+        "img/lugares/apaneca-amavi/4.jpg",
+        "img/lugares/apaneca-amavi/5.jpg",
+        "img/lugares/apaneca-amavi/6.jpg",
+        "img/lugares/apaneca-amavi/7.jpg",
+        "img/lugares/apaneca-amavi/8.jpg"
+      ]
+    },
+    {
+      "id": "decameron-salinitas",
+      "seccion": "playa",
+      "etiqueta": "",
+      "nombre": "Royal Decameron Salinitas · Todo incluido",
+      "link": "https://www.decameron.com/en/hotels/sonsonate/royal-decameron-salinitas/all-inclusive",
+      "precio": "$190 todo incluido",
+      "fechas": "29 y 30",
+      "notas": "Hotel todo incluido frente al mar en Acajutla, Sonsonate (costa del Pacífico)\nVarias piscinas, restaurantes y bares en la playa, entretenimiento nocturno, gimnasio y spa\nSegún Decameron, a unos 50 min de San Salvador\nOjo: confirmar si los $190 son por la noche para los dos y qué incluye (bebidas, impuestos). Check-in desde las 3 p. m.",
+      "fotos": [
+        "img/lugares/decameron-salinitas/1.jpg"
+      ]
+    }
+  ]
+}
