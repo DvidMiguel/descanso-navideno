@@ -1,6 +1,6 @@
 {
   "titulo": "Nuestro descanso navideño",
-  "subtitulo": "Para quedarnos el 28 o 29 de diciembre",
+  "subtitulo": "Para quedarnos el 29 o el 30 de diciembre",
   "secciones": [
     {
       "id": "airbnb",
@@ -16,92 +16,15 @@
       "id": "playa",
       "icono": "🏖️",
       "nombre": "Playa"
-    },
-    {
-      "id": "boqueron",
-      "icono": "🌋",
-      "nombre": "Boquerón"
-    },
-    {
-      "id": "hotel",
-      "icono": "🏨",
-      "nombre": "Hotel SS"
     }
   ],
   "etiquetas": [
     "Ciudad",
     "Montaña",
     "Playa",
-    "Boquerón",
     "Otro"
   ],
   "lugares": [
-    {
-      "id": "s0",
-      "seccion": "hotel",
-      "etiqueta": "",
-      "nombre": "Las Magnolias | Hotel Boutique",
-      "link": "",
-      "precio": "",
-      "fechas": "28 o 29",
-      "notas": "Piscina, desayuno a la carta incluido, Zona Rosa. Google 4.5★",
-      "fotos": []
-    },
-    {
-      "id": "s1",
-      "seccion": "hotel",
-      "etiqueta": "",
-      "nombre": "Kaleo Hotel Boutique",
-      "link": "http://www.hotelkaleo.com/",
-      "precio": "",
-      "fechas": "28 o 29",
-      "notas": "Solo ~12 habitaciones, desayuno a la carta incluido, muy íntimo. Sin piscina. Google 4.7★",
-      "fotos": []
-    },
-    {
-      "id": "s2",
-      "seccion": "hotel",
-      "etiqueta": "",
-      "nombre": "Hilton San Salvador",
-      "link": "https://www.hilton.com/en/hotels/salsahh-hilton-san-salvador/",
-      "precio": "",
-      "fechas": "28 o 29",
-      "notas": "Buffet de desayuno muy elogiado y vistas a la ciudad en pisos altos. Google 4.6★",
-      "fotos": []
-    },
-    {
-      "id": "s3",
-      "seccion": "hotel",
-      "etiqueta": "",
-      "nombre": "Barceló San Salvador",
-      "link": "https://www.barcelo.com/en-us/barcelo-san-salvador/",
-      "precio": "",
-      "fechas": "28 o 29",
-      "notas": "Piscina con jacuzzi, elegancia clásica. Pedir piso alto. Google 4.6★",
-      "fotos": []
-    },
-    {
-      "id": "s4",
-      "seccion": "hotel",
-      "etiqueta": "",
-      "nombre": "Sheraton Presidente",
-      "link": "https://www.marriott.com/en-us/hotels/salsi-sheraton-presidente-san-salvador-hotel/overview/",
-      "precio": "",
-      "fechas": "28 o 29",
-      "notas": "Piscina interior y buen desayuno buffet, junto a Zona Rosa. Google 4.5★",
-      "fotos": []
-    },
-    {
-      "id": "s5",
-      "seccion": "hotel",
-      "etiqueta": "",
-      "nombre": "Hotel Arkam",
-      "link": "https://arkamhotel.com/",
-      "precio": "",
-      "fechas": "28 o 29",
-      "notas": "Restaurante en la azotea, cerca del centro histórico. Google 4.9★",
-      "fotos": []
-    },
     {
       "id": "airbnb-unique",
       "seccion": "airbnb",
@@ -109,7 +32,7 @@
       "nombre": "Avitat Unique · apartamento en Escalón",
       "link": "https://www.airbnb.cl/rooms/1669878837583750366?check_in=2026-12-29&check_out=2026-12-30&guests=2&adults=2",
       "precio": "$88 / noche",
-      "fechas": "28→29 o 29→30",
+      "fechas": "Solo 29→30",
       "notas": "★ 4.93 (41 reseñas) · Anfitrión: Ivette Emely (Superanfitrión)\n1 habitación con cama queen + sofá cama · 1 baño · hasta 3 huéspedes\nPiscina y gimnasio en el piso 15, rooftop con vista a la ciudad, seguridad 24/7 y parqueo asignado gratis\nColonia Escalón, cerca de Galerías y Redondel Masferrer\nOjo: no se permiten visitas y piden identificación de todos los huéspedes. Confirmar disponibilidad y precio final en Airbnb.",
       "fotos": [
         "img/lugares/airbnb-unique/1.jpg",
@@ -128,9 +51,9 @@
       "seccion": "airbnb",
       "etiqueta": "Montaña",
       "nombre": "Cabañas VIU Signature A-Frame",
-      "link": "https://www.airbnb.cl/rooms/1600273880284798497?check_in=2026-12-28&check_out=2026-12-29&guests=2&adults=2",
+      "link": "https://www.airbnb.cl/rooms/1600273880284798497?check_in=2026-12-29&check_out=2026-12-30&guests=2&adults=2",
       "precio": "$128 / noche",
-      "fechas": "28→29 o 29→30",
+      "fechas": "Solo 29→30",
       "notas": "★ 4.95 (22 reseñas) · Favorito entre huéspedes · Anfitrión: Mauricio\nCabaña en A rodeada de bosque cerca de San Salvador, con paredes de vidrio y vista\n1 habitación (cama doble + sofá cama) · 1 baño · hasta 4 huéspedes\nPiscina, parrilla, patio, TV, wifi y parqueo gratis\nOjo: el anuncio no lista detector de humo ni de monóxido. Confirmar disponibilidad y precio final en Airbnb.",
       "fotos": [
         "img/lugares/cabana-viu/1.jpg",
@@ -175,6 +98,41 @@
       "notas": "Hotel todo incluido frente al mar en Acajutla, Sonsonate (costa del Pacífico)\nVarias piscinas, restaurantes y bares en la playa, entretenimiento nocturno, gimnasio y spa\nSegún Decameron, a unos 50 min de San Salvador\nOjo: confirmar si los $190 son por la noche para los dos y qué incluye (bebidas, impuestos). Check-in desde las 3 p. m.",
       "fotos": [
         "img/lugares/decameron-salinitas/1.jpg"
+      ],
+      "noDisponible": true
+    },
+    {
+      "id": "casa-1800-ataco",
+      "seccion": "montana",
+      "etiqueta": "",
+      "nombre": "Casa 1800 · Concepción de Ataco",
+      "link": "https://direct-book.com/properties/casa1800atacodirect?locale=es&items[0][adults]=2&items[0][children]=0&items[0][infants]=0&currency=USD&checkInDate=2026-12-29&checkOutDate=2026-12-30&trackPage=no",
+      "precio": "$120 / noche",
+      "fechas": "Solo 29→30",
+      "notas": "Hotel en Concepción de Ataco (Ruta de las Flores)\nHabitación con cama doble, aire acondicionado y TV, ventana al jardín\nConfirmar disponibilidad y precio final en la página de reservas.",
+      "fotos": [
+        "img/lugares/casa-1800-ataco/1.jpg",
+        "img/lugares/casa-1800-ataco/2.jpg",
+        "img/lugares/casa-1800-ataco/3.jpg"
+      ]
+    },
+    {
+      "id": "loft-vista-jacuzzi",
+      "seccion": "montana",
+      "etiqueta": "",
+      "nombre": "Loft con vista a la montaña y jacuzzi",
+      "link": "https://www.airbnb.com.sv/rooms/1764208073964970146",
+      "precio": "$134 / noche (precio de la app móvil de Airbnb)",
+      "fechas": "29→30 o 30→31",
+      "notas": "Sala con ventanales de piso a techo y vista a las montañas, decorada para Navidad\nTerraza con jacuzzi, sombra y lucecitas\nCocina equipada, 1 habitación con cama y vista, 1 baño\nOjo: el precio de $134 sale solo en la app móvil de Airbnb. Confirmar disponibilidad y precio final ahí.",
+      "fotos": [
+        "img/lugares/loft-vista-jacuzzi/1.jpg",
+        "img/lugares/loft-vista-jacuzzi/2.jpg",
+        "img/lugares/loft-vista-jacuzzi/3.jpg",
+        "img/lugares/loft-vista-jacuzzi/4.jpg",
+        "img/lugares/loft-vista-jacuzzi/5.jpg",
+        "img/lugares/loft-vista-jacuzzi/6.jpg",
+        "img/lugares/loft-vista-jacuzzi/7.jpg"
       ]
     }
   ]

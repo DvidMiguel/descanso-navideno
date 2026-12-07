@@ -38,3 +38,34 @@ button.chip{border:0;cursor:pointer;color:inherit;font-family:inherit}.chip.on{b
 @keyframes fall{to{transform:translateY(105vh) rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){.snow{display:none}}
 .cargando{text-align:center;color:var(--mut);padding:30px 10px}
+/* ---------- v2 ---------- */
+.card.off .ph,.card.off .body h3,.card.off .note{filter:grayscale(1);opacity:.55}
+.likes{display:flex;align-items:center;gap:4px;font-size:.82rem;color:var(--mut);margin-bottom:8px}
+.likes img{width:24px;height:24px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)}
+.num{background:var(--red);color:#fff;border-radius:999px;min-width:30px;height:30px;display:flex;align-items:center;justify-content:center;font-weight:bold}
+.asa{margin-left:auto;font-size:1.5rem;color:var(--mut);cursor:grab;touch-action:none;padding:4px 10px;user-select:none;-webkit-user-select:none}
+.sortable-ghost{opacity:.35}
+.sortable-chosen{box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.hint{text-align:center;color:var(--mut);font-size:.88rem;margin:0 0 10px}
+dialog.dlg{border:0;border-radius:16px;padding:0;width:min(94vw,520px);background:var(--card);color:var(--ink);box-shadow:0 10px 40px rgba(0,0,0,.4)}
+dialog.dlg::backdrop{background:rgba(0,0,0,.5)}
+dialog.dlg form{display:grid;gap:8px;padding:16px;margin:0;border:0}
+dialog.dlg h2{margin:0 0 4px;color:var(--green);font-size:1.2rem}
+dialog.dlg label{font-size:.85rem;color:var(--mut);margin-bottom:-4px}
+.acciones{display:flex;gap:8px;justify-content:flex-end;margin-top:6px}
+.btn.sec{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.login{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 16px;text-align:center;display:grid;gap:12px;justify-items:center}
+.quien{display:flex;gap:22px;justify-content:center}
+.quien button{border:0;background:transparent;font:inherit;color:var(--ink);cursor:pointer;display:grid;justify-items:center;gap:6px}
+.quien img{width:84px;height:84px;border-radius:50%;object-fit:cover;border:3px solid var(--gold)}
+footer{text-align:center;color:var(--mut);font-size:.85rem;padding:10px 14px 30px}
+footer button{border:0;background:transparent;color:var(--mut);text-decoration:underline;font:inherit;cursor:pointer}
+.fila{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 6px 8px 10px;margin-bottom:10px;box-shadow:0 2px 6px rgba(0,0,0,.07)}
+.fila .mini{width:64px;height:64px;border-radius:10px;object-fit:cover;flex:0 0 64px;background:var(--line);display:flex;align-items:center;justify-content:center;font-size:1.6rem}
+.fila .info{flex:1;min-width:0;display:grid;gap:3px}
+.fila .info strong{color:var(--green);font-size:.98rem;line-height:1.2}
+.fila .info small{color:var(--mut);font-size:.8rem;line-height:1.3}
+.fila .likes{margin:0}.fila .likes img{width:20px;height:20px}
+.fila .likes a{margin-left:auto;color:var(--green);font-weight:bold;text-decoration:none}
+.fila.off .mini,.fila.off .info strong{filter:grayscale(1);opacity:.55}
+.fila .num{flex:0 0 30px}

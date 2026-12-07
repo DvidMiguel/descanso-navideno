@@ -38,8 +38,9 @@ img/lugares/<id>/       ← fotos de cada lugar (1.jpg, 2.jpg, …)
 ```
 
 - `id`: único, sin espacios ni tildes.
-- `seccion`: `airbnb`, `montana`, `playa`, `boqueron` u `hotel`.
-- `etiqueta`: solo se usa en Airbnb (`Ciudad`, `Montaña`, `Playa`, `Boquerón`, `Otro`).
+- `seccion`: `airbnb`, `montana` o `playa` (las que estén en `"secciones"`).
+- `etiqueta`: solo se usa en Airbnb (`Ciudad`, `Montaña`, `Playa`, `Otro`).
+- `"noDisponible": true` (opcional): el lugar sale en gris como no disponible.
 - `\n` dentro de `notas` es un salto de línea.
 
 4. **Commit changes**. En 1 o 2 minutos la página se actualiza sola.
@@ -47,8 +48,58 @@ img/lugares/<id>/       ← fotos de cada lugar (1.jpg, 2.jpg, …)
 > Si el JSON queda mal escrito (una coma de más o de menos), la página mostrará
 > "No pude cargar data/lugares.json". Puedes revisarlo pegándolo en https://jsonlint.com
 
-## Qué se guarda en cada teléfono (v1)
+## Botones de cada tarjeta (v2)
 
-Los favoritos ⭐, los lugares agregados con el botón "＋ Agregar opción", las fotos
-extra y los lugares borrados se guardan **solo en ese navegador**, igual que en el
-artefacto original. Compartir favoritos entre los dos y ordenarlos llega en la v2.
+| Botón | Qué hace |
+|---|---|
+| ✏️ | Editar nombre, precio, fechas, notas, link, sección y etiqueta |
+| 🚫 / ✅ | Marcar como **no disponible** (se pone en gris y baja al final) o volver a activarlo |
+| ☆ / ⭐ | Tu like. En **Favoritos** se ve quién le dio like a cada lugar |
+| ☰ | (en Favoritos) arrastrar para ordenarlos del que más les gusta al que menos |
+| 🗑️ | Ocultar el lugar para los dos |
+
+Las ediciones hechas con ✏️ tienen prioridad sobre lo que diga `data/lugares.json`.
+
+## Modo local vs. compartido
+
+- **Modo local** (mientras `js/config.js` tenga `FIREBASE = null`): todo se guarda solo en
+  el teléfono de cada uno.
+- **Modo compartido** (con Firebase): likes, orden, ediciones, "no disponible", fotos y
+  lugares agregados se ven en los dos teléfonos al instante. Para entrar se pide una
+  **palabra secreta** (una vez por teléfono).
+
+## Activar Firebase con palabra secreta (una sola vez, ~10 minutos, gratis)
+
+1. Elijan su palabra secreta. Mejor 2 o 3 palabras (ej. `gatitos en ataco`).
+   No importan mayúsculas ni espacios de más.
+2. Abre `https://dvidmiguel.github.io/descanso-navideno/clave.html`, escribe la palabra,
+   toca **Calcular** y **Copiar**. Eso es la *huella* (64 letras y números). La palabra
+   nunca sale de tu teléfono.
+3. Entra a https://console.firebase.google.com → **Crear proyecto** (nombre:
+   `descanso-navideno`). Google Analytics no hace falta.
+4. En la página del proyecto toca el ícono **`</>`** (Web) → apodo `web` → **Registrar app**
+   (no marques Firebase Hosting). Copia el bloque `firebaseConfig = { ... }`.
+5. En GitHub edita `js/config.js` y reemplaza `export const FIREBASE = null;` por
+   `export const FIREBASE = { ...lo que copiaste... };` → Commit.
+6. **Firestore Database** → Crear base de datos → modo **producción** → ubicación `nam5 (us-central)`.
+7. En Firestore → pestaña **Reglas**, borra lo que haya, pega esto, cambia `PEGA_AQUI_LA_HUELLA`
+   por la huella del paso 2 y toca **Publicar**:
+
+```
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /espacios/{clave}/{document=**} {
+      allow read, write: if clave == 'PEGA_AQUI_LA_HUELLA';
+    }
+  }
+}
+```
+
+8. Abre la página, escribe la palabra secreta y elige quién eres. Los ⭐ que ya tenías en
+   ese teléfono se pasan solos a la versión compartida.
+
+> El `apiKey` de Firebase no es secreto: va en la página pública a propósito. Lo que protege
+> los datos es la regla del paso 7: sin la palabra correcta no se puede leer ni escribir nada.
+> Para cambiar la palabra: calcula la nueva huella y cámbiala en las reglas (los datos viejos
+> quedan con la huella anterior).
