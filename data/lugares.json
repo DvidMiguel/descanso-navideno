@@ -152,6 +152,27 @@
         "img/lugares/cabana-entre-arboles/5.jpg",
         "img/lugares/cabana-entre-arboles/6.jpg"
       ]
+    },
+    {
+      "id": "vista-cabin",
+      "seccion": "montana",
+      "etiqueta": "",
+      "nombre": "Vista Cabin",
+      "link": "https://www.airbnb.com.sv/rooms/1481616216015730055?check_in=2026-12-30&check_out=2026-12-31&guests=2&adults=2",
+      "precio": "$162 / noche",
+      "fechas": "Solo 30→31",
+      "notas": "Cabaña elevada entre el bosque con ventanales y vista a los volcanes\nTerraza con tina al aire libre y sillas para ver el atardecer\nSala, cocina equipada, comedor y baño\nEs parte de un complejo de 3 cabañas (Volcano, Luna y Vista) con piscina, fogata, mesa y área de parrilla\nConfirmar disponibilidad y precio final en Airbnb.",
+      "fotos": [
+        "img/lugares/vista-cabin/1.jpg",
+        "img/lugares/vista-cabin/2.jpg",
+        "img/lugares/vista-cabin/3.jpg",
+        "img/lugares/vista-cabin/4.jpg",
+        "img/lugares/vista-cabin/5.jpg",
+        "img/lugares/vista-cabin/6.jpg",
+        "img/lugares/vista-cabin/7.jpg",
+        "img/lugares/vista-cabin/8.jpg",
+        "img/lugares/vista-cabin/9.jpg"
+      ]
     }
   ]
 }
