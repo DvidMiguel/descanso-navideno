@@ -173,6 +173,25 @@
         "img/lugares/vista-cabin/8.jpg",
         "img/lugares/vista-cabin/9.jpg"
       ]
+    },
+    {
+      "id": "cabanas-de-yaya",
+      "seccion": "airbnb",
+      "etiqueta": "Montaña",
+      "nombre": "Las Cabañas de Yaya",
+      "link": "https://www.airbnb.com.sv/rooms/838324752772986094?check_in=2026-12-29&check_out=2026-12-30&guests=2&adults=2",
+      "precio": "$90 / noche",
+      "fechas": "Solo 29→30",
+      "notas": "Cabaña blanca en medio de un bosque de pinos, con techo verde, ventanales y lucecitas de noche\nSala con puerta de vidrio al bosque, comedor y cocinita equipada (microondas, cafetería, refri pequeña)\n1 habitación con cama · 1 baño con ducha\nJardín con hamaca, sillas, mesa de madera, fogata y bicicleta\nConfirmar disponibilidad y precio final en Airbnb.",
+      "fotos": [
+        "img/lugares/cabanas-de-yaya/1.jpg",
+        "img/lugares/cabanas-de-yaya/2.jpg",
+        "img/lugares/cabanas-de-yaya/3.jpg",
+        "img/lugares/cabanas-de-yaya/4.jpg",
+        "img/lugares/cabanas-de-yaya/5.jpg",
+        "img/lugares/cabanas-de-yaya/6.jpg",
+        "img/lugares/cabanas-de-yaya/7.jpg"
+      ]
     }
   ]
 }
