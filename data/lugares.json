@@ -134,6 +134,24 @@
         "img/lugares/loft-vista-jacuzzi/6.jpg",
         "img/lugares/loft-vista-jacuzzi/7.jpg"
       ]
+    },
+    {
+      "id": "cabana-entre-arboles",
+      "seccion": "montana",
+      "etiqueta": "",
+      "nombre": "Cabaña entre los árboles con piscina",
+      "link": "https://www.airbnb.com.sv/rooms/831347949185136090?check_in=2026-12-30&check_out=2026-12-31&guests=2&adults=2",
+      "precio": "$166 / noche",
+      "fechas": "Solo 30→31",
+      "notas": "Cabaña de madera elevada, rodeada de bosque, con ventanales y terraza con vista\nTerraza con parrilla y sillas · aire acondicionado · cama doble\nDucha al aire libre entre plantas y piscinita privada junto a la cabaña\nConfirmar disponibilidad y precio final en Airbnb.",
+      "fotos": [
+        "img/lugares/cabana-entre-arboles/1.jpg",
+        "img/lugares/cabana-entre-arboles/2.jpg",
+        "img/lugares/cabana-entre-arboles/3.jpg",
+        "img/lugares/cabana-entre-arboles/4.jpg",
+        "img/lugares/cabana-entre-arboles/5.jpg",
+        "img/lugares/cabana-entre-arboles/6.jpg"
+      ]
     }
   ]
 }
