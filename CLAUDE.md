@@ -50,9 +50,13 @@ Encima del JSON, `app.js` aplica un estado compartido `S`:
 - "¿Quién eres?" (Ella/Yo) se guarda por dispositivo en `KEY_QUIEN`.
 - `migrarV1()` pasa favoritos de la v1 (solo localStorage) una sola vez.
 
-**Ojo**: todo lo que esté en `dvidmiguel.github.io` comparte el mismo `localStorage`. Un proyecto
-nuevo en el mismo usuario de GitHub **debe cambiar** `KEY`, `KEY_V1`, `KEY_QUIEN`, `KEY_CLAVE`
-y el prefijo `"descanso-navideno:"` de `huella()` (en `app.js` **y** `clave.html`).
+**Ojo**: todo lo que esté en `dvidmiguel.github.io` comparte el mismo `localStorage`. Las claves de
+este proyecto son `descanso-navidad-gh-v2`, `descanso-navidad-gh-v1`, `descanso-navidad-quien` y
+`descanso-navidad-clave`, y la sal de la huella es `"descanso-navideno:"` (en `app.js` **y** `clave.html`).
+Un proyecto nuevo en el mismo usuario de GitHub **debe usar otras**.
+
+Proyecto derivado: `DvidMiguel/gavsc-convivio` (7 personas, solo Airbnb, presupuesto). Usa el mismo
+proyecto de Firebase con otra palabra secreta; sus claves salen de `APP = "gavsc-convivio"`.
 
 ## Interfaz
 
